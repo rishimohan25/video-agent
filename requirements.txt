@@ -1,0 +1,9 @@
+crewai
+langchain-openai
+langchain-google-genai
+duckduckgo-search
+langchain-community
+gTTS
+moviepy==1.0.3
+pillow
+python-dotenv
