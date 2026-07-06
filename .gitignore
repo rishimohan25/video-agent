@@ -19,3 +19,5 @@ agent_state/
 # Optional: logs and temp files
 *.log
 *.tmp
+test_gemini.py
+medium_article.md

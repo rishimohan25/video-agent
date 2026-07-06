@@ -20,8 +20,8 @@ This project is an autonomous multi-agent workflow that researches heartwarming 
 
 1. **Clone the repository** (or download the source):
    ```bash
-   git clone <repository-url>
-   cd "Video Agent"
+   git clone https://github.com/rishimohan25/video-agent.git
+   cd video-agent
    ```
 
 2. **Set up a Virtual Environment**:
